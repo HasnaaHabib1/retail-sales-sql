@@ -7,8 +7,8 @@ It covers data inspection, ERD, relational model, normalization and SQL queries.
 
 | File | Description |
 |---|---|
-| [Mini_Project5_Doc.pdf](Mini_Project5_Doc.pdf) | Project documentation |
-| [Mini_Project5.sql](Mini_Project5.sql) | Table creation, data loading and queries |
+| [retail-sales_Doc.pdf](retail-sales_Doc.pdf) | Project documentation |
+| [retail-sales.sql](retail-sales.sql) | Table creation, data loading and queries |
 | [script.sql](script.sql) | Full database script (schema and data) |
 
 ## Diagrams
